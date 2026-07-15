@@ -54,28 +54,31 @@ nav ul i{
 }
 .left{
     width: 40%;
+}.big-img{
+    width: 350px;
 }
-.big-img{
-    width: 250px;
-}
+
 .big-img img{
-    width: inherit;
+    width: 100%;
+    display: block;
 }
 .images{
     display: flex;
-    justify-content: space-between;
-    width: 60%;
+    gap: 10px;
     margin-top: 15px;
 }
 .small-img{
-    width: 50px;
+    width: 70px;
+    height: 70px;
     overflow: hidden;
-    border: 1.5;
+    border: 1px solid #ccc;
+    cursor: pointer;
 }
 .small-img img{
-    width: inherit;
-    cursor: pointer ;
-    transition: all 0.3s ease;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s;
 }
 .small-img:hover img{
     transform: scale(1.2);
